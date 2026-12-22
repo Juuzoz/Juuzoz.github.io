@@ -4,7 +4,7 @@ icon: fas fa-info-circle
 order: 1
 ---
 
-> Hello! I am a Finnish 24-year-old game dev student from Tampere. I’m currently on my final year of studies for my Bachelor’s degree. I’ve dabbled in various languages and software’s, but I’m most proficient with Unity and C#. I’m currently looking for work in either game dev, or as a programmer in general.
+> Hello! I am a Finnish 24-year-old developer from Tampere with a Bachelor's in Business Administration (Business Information Systems). I’ve dabbled in various languages and software’s, but I’m most proficient with Unity and C#. I’m currently looking for work in either software or game development.
 
 ----
 
@@ -18,6 +18,8 @@ I have 4+ years of experience with C#, 1 year with Java and I've worked with SQL
 
 4+ years of experience with Unity, and I've used the rest for various projects and courses.
 
-* **Other:** Git, .NET, Trello, DNS, Server hosting
+* **AI Dev Tools:** Claude Code, Antigravity, Codex, Copilot
 
-I've always used Git as my version control, and I've become accustomed to .NET through my familiarity with both C# and Unity. Hosted game servers for over 10 years in various games.
+Used a bunch of different LLM harnesses since about 2024, depending on which one had the best frontier model at the time.
+
+* **Other:** Git, .NET, Trello, DNS, Jira, Server hosting
